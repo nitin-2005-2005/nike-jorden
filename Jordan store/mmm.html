@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Table with Colspan and Rowspan</title>
+  <style>
+    table {
+      border-collapse: collapse;
+      width: 70%;
+    }
+    th, td {
+      border: 1px solid black;
+      padding: 10px; /* self-spacing */
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Sample Table with Colspan and Rowspan</h2>
+
+  <table>
+    <tr>
+      <th rowspan="2">Name</th>
+      <th colspan="2">Subjects</th>
+      <th rowspan="2">Total</th>
+    </tr>
+    <tr>
+      <th>Math</th>
+      <th>Science</th>
+    </tr>
+    <tr>
+      <td>John</td>
+      <td>80</td>
+      <td>90</td>
+      <td>170</td>
+    </tr>
+    <tr>
+      <td>Emma</td>
+      <td>85</td>
+      <td>95</td>
+      <td>180</td>
+    </tr>
+  </table>
+
+</body>
+</html>

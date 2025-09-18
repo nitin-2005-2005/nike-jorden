@@ -1,0 +1,86 @@
+* {
+  margin: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.topnav {
+  float: left;
+  width: 100%;
+  height: auto;
+}
+
+.navwrap {
+  width: fit-content;
+  height: fit-content;
+  margin-left: 20%;
+}
+
+.topnav a {
+  float: left;
+  margin-left: 40px;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+  color: grey;
+  font-family: 'Trebuchet MS', Arial, sans-serif;    
+}
+
+.righticons a {
+  float: right;
+  padding: 13px 16px;
+  text-decoration: none;
+  font-size: 17px;
+  color: grey;
+  margin-right: 10px;
+  font-family: 'Trebuchet MS', Arial, sans-serif;
+}
+
+input {
+  margin-top: 10px;
+  margin-right: 10px;
+  float: right;
+  padding: 5px 16px;
+}
+
+/* Example text gradient */
+.text {
+  font-weight: 800;
+  font-size: 170px;
+  line-height: 0.85;
+  margin-left: 8px;
+  text-transform: uppercase;
+  background: linear-gradient(-225deg, #252525 0%, #302f30 29%, #050505 67%, #ccccc7 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: textclip 5s linear infinite;
+  display: inline-block;
+}
+@keyframes textclip {
+  to { background-position: 200% center; }
+}
+
+/* Fixed slider */
+#slider {
+  overflow: hidden;
+  width: fit-content;
+}
+#slider figure {
+  width: 300%;
+  position: relative;
+  animation: 14s slider infinite;
+}
+#slider figure img {
+  width: 33.3333%;
+  height: 770px;
+  float: left;
+}
+@keyframes slider {
+  0%,30% { left: 0; }
+  33%,63% { left: -100%; }
+  66%,95% { left: -200%; }
+  100% { left: 0; }
+}

@@ -1,0 +1,113 @@
+ @import url("http://fonts.googleapis.com/css2?family=Roboto&display=swap");
+ @import url("http://fonts.googleapis.com/css2?family=Rakkaso&display=swap");
+ * {
+     padding: 0px;
+     margin: 0px;
+     box-sizing: border-box;
+     font-family: "Roboto", sans-serif;
+ }
+ 
+ a {
+     text-decoration: none;
+ }
+ 
+ .heading {
+     font-family: "Rakkas", cursive;
+ }
+ 
+ :root {
+     --color: #19567f;
+     --padding: 20px 10%;
+     -o-tran: all 0.3s ease-in-out;
+ }
+ /***Navigation*/
+ 
+ .navigation {
+     display: flex;
+     justify-content: flex-end;
+     padding: var(--padding);
+     align-items: center;
+ }
+ 
+ .navigation a {
+     margin: 0px 20px;
+     color: grey;
+     transition: var(--tran);
+ }
+ 
+ .navigation a:hover {
+     color: grey;
+ }
+ 
+ #btn,
+ .btn2 {
+     padding: 10px 20px;
+     color: #ffff;
+     background-color: var(--color);
+     border-radius: 20px;
+     text-transform: uppercase;
+     text-align: center;
+ }
+ 
+ .btn {
+     width: 200px;
+ }
+ 
+ #btn:hover,
+ .btn:hover {
+     box-shadow: inset 0px 0px 1px 1px#fafafa;
+     color: lightgrey;
+ }
+ 
+ .banner {
+     display: flex;
+     padding: 20px 5%;
+ }
+ 
+ .bannerThought {
+     width: 40%;
+     padding: 10px;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+ }
+ 
+ .bannerThought h1 {
+     text-transform: uppercase;
+     font-size: 3rem;
+     margin-bottom: 10px;
+ }
+ 
+ .bannerThought h1 span {
+     color: cadetblue;
+     font-family: "Rakkas", cursive;
+ }
+ 
+ .bannerThought p {
+     margin-bottom: 10px;
+ }
+ 
+ .bannerImg {
+     width: 60%;
+     padding: 10px;
+     text-align: center;
+     transition: var(--tran);
+ }
+ 
+ .bannerImg img {
+     width: 600px;
+     animation-name: rotate;
+     animation-timing-function: linear;
+     animation-duration: 3s;
+     animation-delay: 3s;
+     animation-iteration-count: 1;
+ }
+ 
+ @keyframes rotate {
+     form {
+         transform: rotate(0deg);
+     }
+     to {
+         transform: rotate(360deg);
+     }
+ }

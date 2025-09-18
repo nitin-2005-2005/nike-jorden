@@ -1,0 +1,30 @@
+input#search-bar {
+  margin: 0 auto;
+  width: 100%;
+  height: 45px;
+  padding: 0 20px;
+  font-size: 1rem;
+  border: 1px solid #D0CFCE;
+  outline: none;
+}
+
+/* Focus styling */
+input#search-bar:focus {
+  border: 1px solid black;
+  transition: 0.35s ease;
+  color: black;
+}
+
+/* Placeholder focus styles */
+input#search-bar:focus::-webkit-input-placeholder {
+  transition: opacity 0.45s ease; 
+  opacity: 0;
+}
+input#search-bar:focus::-moz-placeholder {
+  transition: opacity 0.45s ease; 
+  opacity: 0;
+}
+input#search-bar:focus:-ms-input-placeholder {
+  transition: opacity 0.45s ease; 
+  opacity: 0;
+}
